@@ -68,22 +68,22 @@ This decentralized voting application uses Hyperledger Fabric Network and Chainc
 Experience Ethereum into the world of permissioned platform of Hyperledger Fabric. This interaction is done through Hyperledger Chaincode EVM hosting Fabric Network to be compatible in compiling Ethereum smart contracts.
 
 Let's consider the followings:
-1. Hyperledger Chaincode EVM
-   1.1. Uses the Fabric Go SDK to plug and interact with the Fabric Network
-   1.2. Chaincode written in Go and made compatible for Ethereum smart contracts deployments and compilations
-   1.3. Build, start Fab Proxy and make it available on port 5000
-2. Fabric Network
-   2.1. This the replacement for Ethereum JSON RPC
-   2.2. Deals in different methods between: channel, peer and EVM 
-3. Voting DApp
-   3.1. Node.js based. Written in Javascript 
-   3.2. Uses Web3 library to process smart contracts' deployments
-   3.3. Uses Solidity as a language to write the smart contracts
-   3.4. Placeholder of all interactions
+1. Hyperledger Chaincode EVM<br>
+   1.1. Uses the Fabric Go SDK to plug and interact with the Fabric Network<br>
+   1.2. Chaincode written in Go and made compatible for Ethereum smart contracts deployments and compilations<br>
+   1.3. Build, start Fab Proxy and make it available on port 5000<br>
+2. Fabric Network<br>
+   2.1. This the replacement for Ethereum JSON RPC<br>
+   2.2. Deals in different methods between: channel, peer and EVM <br>
+3. Voting DApp<br>
+   3.1. Node.js based. Written in Javascript <br>
+   3.2. Uses Web3 library to process smart contracts' deployments<br>
+   3.3. Uses Solidity as a language to write the smart contracts<br>
+   3.4. Placeholder of all interactions<br>
 
-What you will learn:
-        .	Setup/install a decentralized app with: Fabric, Chaincode EVM and Ethereum
-	.	Writing, deploying and compiling Solidity smart contracts
+What you will learn:<br>
+        .	Setup/install a decentralized app with: Fabric, Chaincode EVM and Ethereum<br>
+	.	Writing, deploying and compiling Solidity smart contracts<br>
 	.	Vote and display the polls on a simple web page
 
 # Links
