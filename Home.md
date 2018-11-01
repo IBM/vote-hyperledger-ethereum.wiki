@@ -12,9 +12,7 @@ Blockchain
 
 # Introduction
 
-There are different ways to design asset tracking devices and connect it to the cloud. In this code pattern, the effort done is to set Lora to Lora communication and it is the cheapest and most efficient way to track your assets and connect sensors to it.
-
-One or more node will connect to the gateway to send the incoming data from the sensors and the GPS module to the Watson IoT Platform, and finally to the dashboard.
+This pattern contains a decentralized application that invokes methods on a Solidity smart contract that is running in Hyperledger Fabric. It includes a fabric proxy server that translates Web3 calls to and from a running Hyperledger Fabric and Chaincode EVM to deploy these contracts.
 
 # Author
 
