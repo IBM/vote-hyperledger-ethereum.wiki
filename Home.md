@@ -47,6 +47,9 @@ Now, the following steps are brief introduction to the process of the installati
 
 3. _STEP 3_ - Installing Web3, Solidity and needed dependencies to run the decentralized application. DApp will be listening on port 3000
 
+Happy Blockchaining!
+
+
 # Included components
 
 * [Hyperledger Fabric v1.3](https://github.com/hyperledger/fabric-samples)
