@@ -22,28 +22,30 @@ By [Hovig Ohannessian](https://github.com/hovig)
 
 * https://github.com/IBM/vote-hyperleder-ethereum
 
-# Demo
-
-* 
-
-# Video
-
-* 
-
 # Overview
+
+This decentralized voting application is a simple application that uses Hyperledger Fabric Network and Chaincode EVM to compile Web3 and Solidity smart contracts deployments. 
 
 Developers being more familiar with Ethereum tools and coding aspects, now they can think Ethereum and apply it on Hyperledger infrastructure. 
 
-This decentralized voting application uses Hyperledger Fabric Network and Chaincode EVM to compile Web3 and Solidity smart contracts deployments. 
+After completing this tutorial, you learn about the merged use of both Blockchain's frameworks: Hyperledger (permissioned) and Ethereum (permissionless). 
 
 
 # Flow
 
 ![Architecture](https://raw.githubusercontent.com/IBM/vote-hyperleder-ethereum/master/img/steps.png)
 
-1. STEP 1 - Install Hyperledger Fabric binaries, docker images, clone necessary repos for this project and start the Fabric Network  
-2. STEP 2 - Building and starting Fab Proxy on port 5000
-3. STEP 3 - Installing Web3, Solidity and needed dependencies to run the decentralized application. DApp will be listening on port 3000
+The decentralized voting app in this pattern is built with Ethereum standards, meaning that it uses gas to pay transaction fees. While the Hyperledger Fabric and its network only host this decentralized app and make it easy to deploy and process Solidity smart contracts. The replacement for Ethereum's gas in the Hyperledger Fabric in general is a digital token created with chaincode.
+
+Clone the repo and start owning the project, but make sure before you start with anything, to have all the pre-requisite tools needed with their necessary versions. 
+
+Now the following steps are brief introduction to the process of the installations - for more details go the [README](https://github.com/IBM/vote-hyperleder-ethereum/blob/master/README.md). Take a look on what's next:
+
+1. _STEP 1_ - Install Hyperledger Fabric binaries, docker images, clone necessary repos for this project and start the Fabric Network  
+
+2. _STEP 2_ - Building and starting Fab Proxy on port 5000
+
+3. _STEP 3_ - Installing Web3, Solidity and needed dependencies to run the decentralized application. DApp will be listening on port 3000
 
 # Included components
 
