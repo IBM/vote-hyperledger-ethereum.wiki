@@ -39,7 +39,7 @@ The decentralized voting app in this pattern is built with Ethereum standards, m
 
 Clone the repo and start owning the project, but make sure before you start with anything, to have all the pre-requisite tools needed with their necessary versions. 
 
-Now the following steps are brief introduction to the process of the installations - for more details go the [README](https://github.com/IBM/vote-hyperleder-ethereum/blob/master/README.md). Take a look on what's next:
+Now, the following steps are brief introduction to the process of the installations - for more details go the [README](https://github.com/IBM/vote-hyperleder-ethereum/blob/master/README.md). Take a look on the code and see what's next:
 
 1. _STEP 1_ - Install Hyperledger Fabric binaries, docker images, clone necessary repos for this project and start the Fabric Network  
 
