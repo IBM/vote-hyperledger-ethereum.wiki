@@ -12,7 +12,7 @@ Blockchain
 
 # Introduction
 
-This pattern contains a decentralized application that invokes methods on a Solidity smart contract that is running in Hyperledger Fabric. It includes a fabric proxy server that translates Web3 calls to and from a running Hyperledger Fabric and Chaincode EVM to deploy these contracts.
+This pattern contains a decentralized application that invokes methods on a Solidity smart contract that is running in Hyperledger Fabric. It includes a fabric proxy server that translates Web3 calls to and from a running Hyperledger Fabric and Chaincode EVM combined framework that enables the deployment of these smart contracts.
 
 # Author
 
