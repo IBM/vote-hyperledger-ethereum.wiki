@@ -1,6 +1,6 @@
 # Short Name
 
-Voting DApp using Hyperleder and Ethereum
+Voting DApp using Hyperledger and Ethereum
 
 # Short Description
 
