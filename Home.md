@@ -43,7 +43,7 @@ Now, the following steps are brief introduction to the process of the installati
 
 1. _STEP 1_ - Install Hyperledger Fabric binaries, docker images, clone necessary repos for this project and start the Fabric Network  
 
-2. _STEP 2_ - Building and starting Fab Proxy on port 5000
+2. _STEP 2_ - Building and starting Fab3 Proxy on port 5000
 
 3. _STEP 3_ - Installing Web3, Solidity and needed dependencies to run the decentralized application. DApp will be listening on port 3000
 
@@ -74,7 +74,7 @@ Let's consider the followings:
 1. Hyperledger Chaincode EVM<br>
    1.1. Uses the Fabric Go SDK to plug and interact with the Fabric Network<br>
    1.2. Chaincode written in Go and made compatible for Ethereum smart contracts deployments and compilations<br>
-   1.3. Build, start Fab Proxy and make it available on port 5000<br>
+   1.3. Build, start Fab3 proxy and make it available on port 5000<br>
 2. Fabric Network<br>
    2.1. This the replacement for Ethereum JSON RPC<br>
    2.2. Deals in different methods between: channel, peer and EVM <br>
