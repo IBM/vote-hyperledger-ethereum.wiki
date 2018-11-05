@@ -76,10 +76,10 @@ Let's consider the followings:
    1.2. Chaincode written in Go and made compatible for Ethereum smart contracts deployments and compilations<br>
    1.3. Build, start Fab3 proxy and make it available on port 5000<br>
 2. Fabric Network<br>
-   2.1. This the replacement for Ethereum JSON RPC<br>
+   2.1. This is the replacement for Ethereum JSON RPC<br>
    2.2. Deals in different methods between: channel, peer and EVM <br>
 3. Voting DApp<br>
-   3.1. Node.js based. Written in Javascript <br>
+   3.1. Node.js based, written in Javascript <br>
    3.2. Uses Web3 library to process smart contracts' deployments<br>
    3.3. Uses Solidity as a language to write the smart contracts<br>
    3.4. Placeholder of all interactions<br>
